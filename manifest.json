@@ -1,0 +1,9 @@
+{
+  "name": "Smart Cart Academy V2",
+  "short_name": "SmartCartV2",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "theme_color": "#1e73f2",
+  "background_color": "#edf6ff",
+  "icons": []
+}
